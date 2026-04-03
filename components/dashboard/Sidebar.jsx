@@ -22,7 +22,7 @@ export default function Sidebar() {
           className="flex items-center gap-3 px-4 py-3 rounded-lg text-sidebar-foreground hover:bg-sidebar-accent/20 transition-colors"
         >
           <Wallet className="w-5 h-5" />
-          Accounts
+          Active Loan
         </a>
         <a
           href="#"
